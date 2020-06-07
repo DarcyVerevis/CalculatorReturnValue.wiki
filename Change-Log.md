@@ -6,12 +6,23 @@
 
 <tr>
 <td>Fixes:</td>
-<td>
-<tr>-Add button correctly adds</tr>
-<tr>-Subtract button correctly subtracts</tr>
-<tr>-Multiply button correctly multiplies</tr>
-<tr>-Divide button correctly divides</tr>
-</td>
+</tr>
+
+<tr>
+<td></td>
+<td>-Add button correctly adds</td>
+</tr>
+<tr>
+<td></td>
+<td>-Subtract button correctly subtracts</td>
+</tr>
+<tr>
+<td></td>
+<td>-Multiply button correctly multiplies</td>
+</tr>
+<tr>
+<td></td>
+<td>-Divide button correctly divides</td>
 </tr>
 
 <tr>
