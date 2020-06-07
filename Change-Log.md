@@ -6,10 +6,6 @@
 
 <tr>
 <td>Fixes:</td>
-</tr>
-
-<tr>
-<td></td>
 <td>-Add button correctly adds</td>
 </tr>
 <tr>
